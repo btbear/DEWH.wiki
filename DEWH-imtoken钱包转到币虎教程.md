@@ -1,1 +1,1 @@
-![](http://qiniuimg.4ero.cn/dewh_1.png)
+![](http://qiniuimg.4ero.cn/dewh_1.jpg)
