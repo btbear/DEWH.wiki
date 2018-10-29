@@ -1,1 +1,12 @@
+1、登录币虎app
 ![](http://qiniuimg.4ero.cn/dewh_1.jpg)
+2、点击我的，进入币虎的个人中心
+![](http://qiniuimg.4ero.cn/dewh_2.jpg)
+3、点击我的资产，进入我的资产管理
+![](http://qiniuimg.4ero.cn/dewh_3.jpg)
+![](http://qiniuimg.4ero.cn/dewh_4.jpg)
+![](http://qiniuimg.4ero.cn/dewh_5.jpg)
+![](http://qiniuimg.4ero.cn/dewh_6.jpg)
+![](http://qiniuimg.4ero.cn/dewh_7.jpg)
+![](http://qiniuimg.4ero.cn/dewh_8.jpg)
+![](http://qiniuimg.4ero.cn/dewh_9.jpg)
